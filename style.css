@@ -1,0 +1,75 @@
+:root{--red:#d81e1e;--grey:#5c5c5c;--pad:clamp(20px,5vw,80px);--big:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#fff;-webkit-text-size-adjust:100%}
+body{margin:0;color:#000;font:400 19px/1.45 "Sofia Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,p,dl,dd,blockquote{margin:0}
+a{color:inherit;text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+
+.concept{padding:7px var(--pad);background:#000;color:#fff;font-size:14px;line-height:1.35;text-align:center}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:28px;padding:12px var(--pad);background:#fff}
+header p{margin-right:auto;font-weight:600}
+nav{display:flex;gap:26px}
+nav a{padding:10px 0;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.btn{position:relative;z-index:3;display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;background:var(--red);color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#000;box-shadow:inset 0 0 0 2px #fff}
+.btn.line{background:none;box-shadow:inset 0 0 0 2px #fff}
+.btn.line:hover{background:#fff;color:#000}
+
+/* the track is white and set to "difference", so it prints black on white and white on black */
+main{position:relative;isolation:isolate;background:#fff;overflow:clip}
+#track{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;mix-blend-mode:difference;fill:#fff}
+#track path{opacity:0}
+#track .on{opacity:1}
+
+.hero{display:flex;flex-direction:column;justify-content:space-between;min-height:min(100svh - 106px,72vw);padding:8px var(--pad) 36px}
+h1{width:min(84%,(100svh - 300px)*2.2);font:850 30vw/.78 var(--big);letter-spacing:-.02em;white-space:nowrap}
+h1 span{display:block;width:max-content;font-size:30vw;padding-top:.05em}
+h1 span+span{font-size:18vw}
+.hero p{max-width:22em;margin-top:24px;font-size:24px;line-height:1.3}
+
+h2{font:800 clamp(34px,3.6vw,52px)/1 var(--big)}
+.work{padding:clamp(72px,14vh,140px) 26vw clamp(90px,18vh,180px) var(--pad)}
+dl{margin-top:26px}
+dl div{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px 32px;align-items:baseline;padding:9px 0}
+dt{font:850 clamp(48px,6.6vw,104px)/.92 var(--big);letter-spacing:-.015em}
+dd{font-size:20px;color:var(--grey);line-height:1.35}
+
+.reviews{padding:clamp(150px,30vh,300px) var(--pad) clamp(90px,16vh,160px) 30vw}
+.lead p{margin-top:22px;font:850 clamp(54px,8.6vw,136px)/.88 var(--big);letter-spacing:-.018em;text-wrap:balance}
+blockquote footer{margin-top:10px;color:var(--grey)}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:48px 0 34px}
+.more p{font-size:22px;line-height:1.35}
+.reviews>a{font-weight:700}
+
+.visit{padding:clamp(80px,15vh,150px) var(--pad) 40px 30vw;background:#000;color:#fff}
+.visit h2{font-size:clamp(50px,7.6vw,120px);font-weight:850;line-height:.9;letter-spacing:-.015em}
+table{width:min(100%,460px);margin-top:34px;border-collapse:collapse}
+th,td{padding:7px 0;font-weight:400;text-align:left;font-size:20px}
+td{text-align:right}
+.now :is(th,td){font-weight:700}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.fine{max-width:60ch;margin-top:72px;font-size:14px;color:#b5b5b5}
+
+@media(max-width:980px){nav{display:none}}
+@media(max-width:700px){
+  body{font-size:18px}
+  header{gap:12px;padding-block:10px}
+  header p{font-size:16px;line-height:1.25}
+  .btn{padding-inline:16px}
+  .hero{min-height:0;padding-bottom:20px}
+  h1{width:calc(100% - 46px);padding-top:14px}
+  .hero p{max-width:13em;margin-top:26px;font-size:21px}
+  .work{padding:64px 76px 40px var(--pad)}
+  dl div{display:block;padding:10px 0}
+  dt{font-size:58px}
+  dd{font-size:18px}
+  .reviews{padding:60px 76px 80px var(--pad)}
+  .lead p{font-size:60px}
+  .more{grid-template-columns:1fr;gap:26px;margin:36px 0 28px}
+  .visit{padding:72px 76px 28px var(--pad)}
+  .visit h2{font-size:46px}
+  th,td{font-size:18px}
+  .acts .btn{width:100%}
+}
