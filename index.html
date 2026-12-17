@@ -6,65 +6,86 @@
 <title>Camacho Auto Service website concept</title>
 <meta name="description" content="Unofficial website concept for an auto repair shop in Carrollton, Texas.">
 <meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#0f2140">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700..900&family=Sofia+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<!-- icons: Tabler Icons, MIT license, https://tabler.io/icons -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="disc" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /><path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /><path d="M7 12a5 5 0 0 1 5 -5" /><path d="M12 17a5 5 0 0 0 5 -5" /></symbol>
+  <symbol id="wheel" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /><path d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /><path d="M3 12h6" /><path d="M15 12h6" /><path d="M13.6 9.4l3.4 -4.8" /><path d="M10.4 14.6l-3.4 4.8" /><path d="M7 4.6l3.4 4.8" /><path d="M13.6 14.6l3.4 4.8" /></symbol>
+  <symbol id="engine" viewBox="0 0 24 24"><path d="M3 10v6" /><path d="M12 5v3" /><path d="M10 5h4" /><path d="M5 13h-2" /><path d="M6 10h2l2 -2h3.382a1 1 0 0 1 .894 .553l1.448 2.894a1 1 0 0 0 .894 .553h1.382v-2h2a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-2v-2h-3v2a1 1 0 0 1 -1 1h-3.465a1 1 0 0 1 -.832 -.445l-1.703 -2.555h-2v-6" /></symbol>
+  <symbol id="volume" viewBox="0 0 24 24"><path d="M15 8a5 5 0 0 1 0 8" /><path d="M17.7 5a9 9 0 0 1 0 14" /><path d="M6 15h-2a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1h2l3.5 -4.5a.8 .8 0 0 1 1.5 .5v14a.8 .8 0 0 1 -1.5 .5l-3.5 -4.5" /></symbol>
+  <symbol id="car-suspension" viewBox="0 0 24 24"><path d="M12 22a3 3 0 1 1 0 -6a3 3 0 0 1 0 6" /><path d="M12 16v-12" /><path d="M13 2h-2v2h2v-2" /><path d="M9 11l6 -1" /><path d="M9 14l6 -1" /><path d="M9 8l6 -1" /></symbol>
+  <symbol id="clipboard-check" viewBox="0 0 24 24"><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2" /><path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2" /><path d="M9 14l2 2l4 -4" /></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" /></symbol>
+  <symbol id="map-pin" viewBox="0 0 24 24"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" /></symbol>
+</svg>
+
 <p class="concept">Design concept by Syed Kazmi. This is not Camacho Auto Service's official website.</p>
-<header>
-  <p id="open"></p>
-  <nav aria-label="Main"><a href="#work">Services</a><a href="#reviews">Reviews</a><a href="#visit">Hours and address</a></nav>
-  <a class="btn" href="tel:+19728207100">Call (972) 820-7100</a>
-</header>
+<div class="bar"><div class="wrap">
+  <p class="status"><i class="dot"></i><span id="open"></span></p>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Camacho+Auto+Service+1859+N+Josey+Ln+Carrollton+TX+75006" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#map-pin"/></svg>1859 N Josey Ln, Carrollton</a>
+</div></div>
+<header><div class="wrap">
+  <a class="logo" href="#top">Camacho <span>Auto Service</span></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#reviews">Reviews</a><a href="#visit">Visit us</a></nav>
+  <a class="tel" href="tel:+19728207100"><svg class="ic" aria-hidden="true"><use href="#phone"/></svg>(972) 820-7100</a>
+</div></header>
 
-<main id="main">
-  <section class="hero">
-    <h1 aria-label="Camacho Auto Service"><span>Camacho</span><span>Auto Service</span></h1>
-    <p>Family-owned auto repair on Josey Lane in Carrollton, Texas.</p>
-  </section>
+<main id="top">
+  <section class="hero"><div class="wrap">
+    <div>
+      <h1>Complete auto repair in Carrollton</h1>
+      <p>Family owned and operated on Josey Lane.</p>
+      <div class="acts"><a class="btn" href="tel:+19728207100"><svg class="ic" aria-hidden="true"><use href="#phone"/></svg>Call the shop</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Camacho+Auto+Service+1859+N+Josey+Ln+Carrollton+TX+75006" target="_blank" rel="noopener">Get directions</a></div>
+      <a class="rate" href="#reviews"><span class="stars" role="img" aria-label="4.4 out of 5 stars"></span>4.4 from 56 Google reviews</a>
+    </div>
+    <div class="hours">
+      <h2>Shop hours</h2>
+      <table><tbody id="week">
+        <tr><th scope="row">Monday</th><td>8 am to 6 pm</td></tr>
+        <tr><th scope="row">Tuesday</th><td>8 am to 6 pm</td></tr>
+        <tr><th scope="row">Wednesday</th><td>8 am to 6 pm</td></tr>
+        <tr><th scope="row">Thursday</th><td>8 am to 6 pm</td></tr>
+        <tr><th scope="row">Friday</th><td>8 am to 6 pm</td></tr>
+        <tr><th scope="row">Saturday</th><td>8 am to 2 pm</td></tr>
+        <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+      </tbody></table>
+    </div>
+  </div></section>
 
-  <section class="work" id="work">
-    <h2>What we work on</h2>
-    <dl>
-      <div><dt>Brakes</dt><dd>Squealing, grinding or a soft pedal</dd></div>
-      <div><dt>Tires</dt><dd>New and used, and cars that shake or pull</dd></div>
-      <div><dt>Engine</dt><dd>Oil changes, warning lights, overheating</dd></div>
-      <div><dt>Exhaust</dt><dd>A car that got loud, or fumes inside</dd></div>
-      <div><dt>Suspension</dt><dd>Clunks over bumps, bouncing after a dip</dd></div>
-      <div><dt>State inspections</dt><dd>Come by during shop hours</dd></div>
-    </dl>
-  </section>
+  <section class="services" id="services"><div class="wrap">
+    <h2>What we fix</h2>
+    <ul>
+      <li><svg class="ic" aria-hidden="true"><use href="#disc"/></svg><h3>Brakes</h3><p>Squealing, grinding, or a pedal that feels soft.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#wheel"/></svg><h3>Tires</h3><p>New and used tires, and cars that shake or pull.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#engine"/></svg><h3>Engine</h3><p>Oil changes, warning lights, and engine rebuilds.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#volume"/></svg><h3>Mufflers and exhaust</h3><p>A car that got loud, or a smell of fumes inside.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#car-suspension"/></svg><h3>Suspension</h3><p>Clunks over bumps, or bouncing after a dip.</p></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#clipboard-check"/></svg><h3>State inspections</h3><p>Come by any time the shop is open.</p></li>
+    </ul>
+  </div></section>
 
-  <section class="reviews" id="reviews">
-    <h2>4.4 out of 5 from 56 Google reviews</h2>
-    <blockquote class="lead"><p>An honest mechanic. Does more need to be said?</p><footer>Mr. Martinez</footer></blockquote>
-    <div class="more">
+  <section class="reviews" id="reviews"><div class="wrap">
+    <div class="score"><h2>What customers say</h2><p class="big">4.4</p><span class="stars" role="img" aria-label="4.4 out of 5 stars"></span><p>56 Google reviews</p><a href="https://search.google.com/local/reviews?placeid=ChIJ22j7OG8mTIYRTwCOmDdnwf8" target="_blank" rel="noopener">Read them on Google</a></div>
+    <div class="quotes">
+      <blockquote><p>An honest mechanic. Does more need to be said?</p><footer>Mr. Martinez</footer></blockquote>
       <blockquote><p>Reasonable rates and honest mechanics!</p><footer>Jeffrey G.</footer></blockquote>
       <blockquote><p>I highly recommend this place for any vehicle inspection or service.</p><footer>Arthur</footer></blockquote>
     </div>
-    <a href="https://search.google.com/local/reviews?placeid=ChIJ22j7OG8mTIYRTwCOmDdnwf8" target="_blank" rel="noopener">Read all reviews on Google</a>
-  </section>
+  </div></section>
 
-  <section class="visit" id="visit">
-    <h2>1859 N Josey Ln<br>Carrollton, TX 75006</h2>
-    <table id="hours">
-      <tbody>
-        <tr><th scope="row">Monday to Friday</th><td>8 am to 6 pm</td></tr>
-        <tr><th scope="row">Saturday</th><td>8 am to 2 pm</td></tr>
-        <tr><th scope="row">Sunday</th><td>Closed</td></tr>
-      </tbody>
-    </table>
-    <div class="acts">
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Camacho+Auto+Service+1859+N+Josey+Ln+Carrollton+TX+75006" target="_blank" rel="noopener">Get directions</a>
-      <a class="btn line" href="tel:+19728207100">Call (972) 820-7100</a>
-    </div>
-    <p class="fine">Unofficial concept. Address, phone, hours and reviews come from public listings in December 2026. Services come from the shop's Facebook page.</p>
-  </section>
-
-  <svg id="track" aria-hidden="true" focusable="false"></svg>
+  <section class="visit" id="visit"><div class="wrap">
+    <div><h2>Car trouble? Bring it by.</h2><p>1859 N Josey Ln, Carrollton, TX 75006</p></div>
+    <div class="acts"><a class="btn white" href="tel:+19728207100"><svg class="ic" aria-hidden="true"><use href="#phone"/></svg>(972) 820-7100</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Camacho+Auto+Service+1859+N+Josey+Ln+Carrollton+TX+75006" target="_blank" rel="noopener">Get directions</a></div>
+  </div></section>
 </main>
+
+<footer class="foot"><div class="wrap"><p><b>Camacho Auto Service</b><br>Monday to Friday 8 to 6, Saturday 8 to 2</p><p class="fine">Unofficial concept. Address, phone, hours and reviews come from public listings in December 2026. Services come from the shop's Facebook page.</p></div></footer>
+<a class="callbar" href="tel:+19728207100"><svg class="ic" aria-hidden="true"><use href="#phone"/></svg>Call the shop</a>
 <script src="main.js"></script>
 </body>
 </html>
